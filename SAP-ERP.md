@@ -21,3 +21,19 @@
     * Travel Management
     * Environment, Health & Safety
     * Real-Estate Management   
+
+Industry-specific enhancements
+- Automotive
+- Healthcare (ISH)
+- High tech
+- Retail (ISR)
+- Insurance
+- Oil & Gas (IS Oil & Gas)
+- Utilities (ISU)
+- Public Sector (IS PSCD)
+- Telecom 
+- Banking
+- Media
+- Airlines & Defense
+- Engineering Construction & Operations
+etc.,

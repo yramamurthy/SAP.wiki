@@ -20,16 +20,42 @@
       * quality control
   * SAP ERP Financials
     * Financial Accounting (FI)
+      * General Ledger (GL)
+      * Accounts Payable (AP)
+      * Accounts Receivable (AR)
+      * Asset Accounting (AA)
     * Management Accounting (CO)
+      * product costing
+      * cost of goods sold
+      * overheads
+      * actual costing of inventory
     * Financial Supply Chain Management (FSCM)
+      * collection management
+      * dispute management
+      * online payment facility for customers (biller direct)
+      * online payment facility to vendors (payer direct)
+      * credit management
     * Treasury
+      * Funds
+      * Securities
+      * Derivatives
+      * Loans
+      * Financial Stocks
+      * Market Risks
   * SAP ERP Human Captial Management (HCM)
     * HCM Core
-       * Payroll, Training
+       * Organizational management
+       * personnel administration
+       * Payroll
+       * Personal development
+       * time management
     * HCM Extensions
        * e-recruiting
+       * enterprise learning
     * HCM Service Delivery
-       * ESS
+       * ESS (Employee Self Service)
+       * EIC (Employee Interaction Center)
+       * ...
   * Corporate Services
     * Travel Management
     * Environment, Health & Safety

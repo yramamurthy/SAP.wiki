@@ -22,7 +22,7 @@
     * Environment, Health & Safety
     * Real-Estate Management   
 
-Industry-specific enhancements
+Industry-specific enhancements/solutions
 - Automotive
 - Healthcare (ISH)
 - High tech

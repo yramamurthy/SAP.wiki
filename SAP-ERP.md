@@ -1,10 +1,23 @@
 * SAP ERP
   * SAP ERP Operations
     * Sales & Distribution (SD)
+      * Creation of sales orders
+      * Checking the availability of the requested products
+      * price calculation
+      * delivery
+      * billing
     * Materials Management (MM)
+      * creation of purchase orders for procuring material & services from external vendors
+      * verifying incoming invoices
+      * managing inventory
     * Production Planning (PP)
+      * planning the production of the materials and execution
     * Logistics Execution (LE)
+      * controls & organizes the movement of materials
     * Quality Management (QM)
+      * quality planning
+      * quality inspection
+      * quality control
   * SAP ERP Financials
     * Financial Accounting (FI)
     * Management Accounting (CO)
@@ -36,4 +49,4 @@ Industry-specific enhancements/solutions
 - Media
 - Airlines & Defense
 - Engineering Construction & Operations
-etc.,
+- Etc.,

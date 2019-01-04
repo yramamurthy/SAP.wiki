@@ -1,6 +1,7 @@
 Welcome to the SAP wiki! Following topics are covered.
 
 * SAP ERP
+* SAP HANA
 * SAP S/4HANA
 * SAP S/4HANA Cloud SDK 
   * Side-by-side extensions for SAP S/4HANA Cloud
@@ -9,7 +10,6 @@ Welcome to the SAP wiki! Following topics are covered.
   * FabricService
   * MultichainService
 * SAP Cloud Platform
-* SAP HANA
 * ABAP on Cloud
 * SAP Cloud Platform Functions
 * SAP Leonardo

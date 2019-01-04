@@ -11,3 +11,4 @@
 * [SAP Teched online](https://events.sap.com/teched/en/home)
 * [SAP Events](https://events.sap.com/)
 * [SAP Services Hub](http://www.sapserviceshub.com/)
+* [SAP ONE Support Launchpad](https://launchpad.support.sap.com/)
